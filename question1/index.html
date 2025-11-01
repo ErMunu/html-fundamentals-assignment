@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a software developer.">
+    <meta name="keywords" content="Software Developer, Portfolio, Web Developer">
+    <meta name="author" content="Muntazir Ahmad">
+    <title>Software Developer Portfolio</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding-top: 56px; }
+        .hero-section { background-color: #f8f9fa; padding: 4rem 2rem; }
+        .project-card { 
+            margin-bottom: 2rem; 
+            cursor: pointer; 
+            transition: transform 0.2s ease-in-out; 
+        }
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+        .footer { background-color: #343a40; color: white; padding: 2rem 0; }
+        .skills-list { 
+            list-style: none; 
+            padding: 0; 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+        }
+        .skill-badge { 
+            margin: 5px; 
+            padding: 10px 15px; 
+            border-radius: 20px; 
+            font-weight: bold; 
+            color: white; 
+        }
+        .skills-category { 
+            width: 100%; 
+            text-align: center; 
+            font-weight: bold; 
+            margin-top: 20px; 
+            margin-bottom: 10px; 
+            font-size: 1.2rem; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">Muntazir Ahmad</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section text-center">
+            <div class="container">
+                <h1 class="display-4">Muntazir Ahmad</h1>
+                <p class="lead">Software Engineer II @ Meta (via Wipro)<br>Full Stack Developer | PHP • MySQL • JavaScript | Crafting Scalable, Secure & Efficient Web Apps</p>
+            </div>
+        </section>
+
+        <section id="about" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">About Me</h2>
+                <div class="row">
+                    <div class="col-md-4 text-center">
+                        <img src="https://media.licdn.com/dms/image/v2/D4D03AQHzAf9zGYzumw/profile-displayphoto-shrink_800_800/B4DZb69.6KGYAc-/0/1747967276154?e=1763596800&v=beta&t=qTOvrm_Bc6vVgIahbk9PRYw3V3ciQO6lfjqps3mhn5U" class="img-fluid rounded-circle mb-3" alt="A professional headshot of Muntazir Ahmad.">
+                    </div>
+                    <div class="col-md-8">
+                        <p>Results-driven individual with a solid track record in delivering quality work. Known for excellent
+                            communication and teamwork abilities, with a commitment to achieving company goals and
+                            delivering exceptional service. Passionate about continuous learning and professional development.</p>
+                        <h3>Skills</h3>
+                        <ul class="skills-list">
+                            <li class="skills-category">Tech Stack & Languages</li>
+                            <li class="skill-badge bg-info text-dark">MERN</li>
+                            <li class="skill-badge bg-success">LAMP</li>
+                            <li class="skill-badge bg-warning text-dark">PHP</li>
+                            <li class="skill-badge bg-danger">JavaScript</li>
+                            <li class="skill-badge bg-success">Python</li>
+                            <li class="skill-badge bg-warning text-dark">SQL</li>
+                            <li class="skill-badge bg-info text-dark">CSS</li>
+                            <li class="skill-badge bg-secondary">HTML</li>
+                            
+                            <li class="skills-category">Frameworks & Libraries</li>
+                            <li class="skill-badge bg-info text-dark">Laravel</li>
+                            <li class="skill-badge bg-success">Reactjs</li>
+                            <li class="skill-badge bg-danger">FastAPI</li>
+                            <li class="skill-badge bg-info text-dark">Symfony</li>
+                            
+                            <li class="skills-category">Databases</li>
+                            <li class="skill-badge bg-info text-dark">MySQL</li>
+                            <li class="skill-badge bg-secondary">Mongodb</li>
+                            <li class="skill-badge bg-success">PostgreSQL</li>
+                            <li class="skill-badge bg-danger">Redis</li>
+
+                            <li class="skills-category">Other</li>
+                            <li class="skill-badge bg-success">Docker</li>
+                            <li class="skill-badge bg-dark">AWS (EC2, S3)</li>
+                            <li class="skill-badge bg-primary">CI/CD</li>
+                            <li class="skill-badge bg-danger">Problem Solving</li>
+                            <li class="skill-badge bg-dark">API Integration</li>
+                            <li class="skill-badge bg-primary">Microservices</li>
+                            <li class="skill-badge bg-danger">RESTful APIs</li>
+                            <li class="skill-badge bg-warning text-dark">Team Collaboration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="bg-light py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Projects</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card project-card" onclick="window.location.href='https://j1k.org/'">
+                            <img src="images/j1k.png" class="card-img-top" alt="Screenshot of j1k - 3D Developer Portfolio">
+                            <div class="card-body">
+                                <h5 class="card-title">j1k - 3D Developer Portfolio</h5>
+                                <p class="card-text">This project is a modern 3D portfolio website showcasing skills and work through customizable 3D sections and engaging animations. It features a 3D hero section with a desktop model, interactive experience and work sections, 3D skills visualization, animated project and testimonial sections, a contact form with a 3D earth model, and dynamic 3D star backgrounds. The design is fully responsive and optimized for immersive user experience.</p>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item"><strong>Technologies:</strong> React.js, Three.js, React Three Fiber, React Three Drei, Tailwind CSS, Framer Motion, EmailJS, Vite</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card project-card" onclick="window.location.href='https://todojs.muntazir.in/'">
+                            <img src="images/todo.png" class="card-img-top" alt="Screenshot of Todo List Application">
+                            <div class="card-body">
+                                <h5 class="card-title">Todo List Application using Object-Oriented Programming (OOP) in JavaScript</h5>
+                                <p class="card-text">A simple and interactive Todo List web application built using JavaScript's Object-Oriented Programming approach. Users can add and manage tasks dynamically with a clean and efficient design. The app demonstrates the use of OOP principles in frontend JavaScript development for better code organization and modularity.</p>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item"><strong>Technologies:</strong> JavaScript (ES6+ OOP), HTML5, CSS3</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card project-card" onclick="window.location.href='https://superhero.muntazir.in/'">
+                            <img src="images/superhero.png" class="card-img-top" alt="Screenshot of Superhero Information App">
+                            <div class="card-body">
+                                <h5 class="card-title">Superhero Information App</h5>
+                                <p class="card-text">A web application designed for superhero information display and interaction, likely allowing users to explore various superheroes, their attributes, and related data. Typically, such apps provide search, filtering, and detailed views of superhero facts, aiming at an engaging and informative user experience.</p>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item"><strong>Technologies:</strong> JavaScript, HTML5, CSS3, APIs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Education</h2>
+                <ol class="list-group list-group-numbered text-center">
+                    <li class="list-group-item"><strong>Minor in Computer Science Engineering & Advanced Technologies</strong> - Indian Institute of Technology, Mandi (2025)</li>
+                    <li class="list-group-item"><strong>Bachelor of Technology in Computer Science Engineering</strong> - Glocal University, Saharanpur(2019)</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer text-center">
+        <div class="container">
+            <p>Copyright &copy; 2025 Muntazir Ahmad. All Rights Reserved.</p>
+            <p>
+                <a href="https://github.com/ermunu" target="_blank" class="text-white">GitHub</a> |
+                <a href="https://linkedin.com/in/ermunu" target="_blank" class="text-white">LinkedIn</a> |
+                <a href="mailto:html_portfolio@muntazir.in" class="text-white">Email</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
